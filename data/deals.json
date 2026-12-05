@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T04:57:19Z",
+ "generated": "2026-12-05T12:52:23Z",
  "currency": "USD",
- "history_days": 52,
+ "history_days": 53,
  "min_history_days": 7,
  "no_direct_airports": [
   "BGY",
@@ -14,6 +14,7 @@
   "GRZ",
   "INN",
   "KTW",
+  "LJU",
   "TFN",
   "TFS",
   "TRN",
@@ -21,24 +22,46 @@
  ],
  "offers": [
   {
-   "airport": "SOF",
-   "airport_name": "Sofia",
-   "depart": "2027-06-18",
-   "return": "2027-06-25",
-   "price": 176.0,
+   "airport": "KRK",
+   "airport_name": "Krakow",
+   "depart": "2027-06-29",
+   "return": "2027-07-04",
+   "price": 171.0,
    "airline": "W6",
-   "flight": "4402",
-   "baseline": 251,
+   "flight": "1998",
+   "baseline": 255,
    "basis": "history",
-   "discount": 0.299,
-   "link": "https://www.aviasales.com/search/TLV1806SOF25061?t=W618133098001813320000000170TLVSOF18139023001813911300000150SOFTLV_02eb83453e2766f61003fea8a1d761e2_14620&search_date=02122026&expected_price_uuid=01a23533-53ed-8040-2dd1-06a566d117c8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nhXfQoqfxstWr4qemENVWw&expected_price_source=share&expected_price_currency=usd&expected_price=176",
+   "discount": 0.329,
+   "link": "https://www.aviasales.com/search/TLV2906KRK04071?t=W618143013001814311200000225TLVKRK18146796001814695800000210KRKTLV_0303c57c2558fd4662520ed600786701_14254&search_date=05122026&expected_price_uuid=01a2438d-85f3-8040-2495-063ccac5929f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_RZoeYvOdKNnqhXwYyM8Tw&expected_price_source=share&expected_price_currency=usd&expected_price=171",
    "destinations": [
     {
-     "name": "Bansko",
-     "country": "Bulgaria",
+     "name": "Szczyrk",
+     "country": "Poland",
      "type": "lift",
-     "transfer": "~2h-2h15",
-     "notes": "Often cheap flights"
+     "transfer": "~1h-1h15 (KTW)",
+     "notes": "Your list"
+    }
+   ]
+  },
+  {
+   "airport": "NCE",
+   "airport_name": "Nice",
+   "depart": "2027-01-27",
+   "return": "2027-02-10",
+   "price": 161.0,
+   "airline": "TO",
+   "flight": "3481",
+   "baseline": 230,
+   "basis": "history",
+   "discount": 0.3,
+   "link": "https://www.aviasales.com/search/TLV2701NCE10021?t=TO18010572001801068000000240TLVNCE18022446001802262600000240NCETLV_198e066173e32a6b52466f8fc9d2dcfd_13441&search_date=04122026&expected_price_uuid=01a24359-d3cd-8030-278c-047827e3a8b5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=cxOddxHsB4rnaaUCmDBUxw&expected_price_source=share&expected_price_currency=usd&expected_price=161",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
@@ -53,7 +76,7 @@
    "baseline": 456,
    "basis": "history",
    "discount": 0.285,
-   "link": "https://www.aviasales.com/search/TLV1009NCE17091?t=LY18205569001820568600000255TLVNCE18211782001821195600000230NCETLV_89c15c0848324a5c78a300a7cfdb3597_27087&search_date=02122026&expected_price_uuid=01a23844-61b3-8030-ea04-d9d065c851c3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wOOZDrbdaK-hH7FRPqmFMQ&expected_price_source=share&expected_price_currency=usd&expected_price=326",
+   "link": "https://www.aviasales.com/search/TLV1009NCE17091?t=LY18205569001820568600000255TLVNCE18211782001821195600000230NCETLV_89c15c0848324a5c78a300a7cfdb3597_27097&search_date=04122026&expected_price_uuid=01a24203-b580-8030-ed96-b7f47a0222f4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wOOZDrbdaK-hH7FRPqmFMQ&expected_price_source=share&expected_price_currency=usd&expected_price=326",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -87,24 +110,90 @@
    ]
   },
   {
-   "airport": "NCE",
-   "airport_name": "Nice",
-   "depart": "2027-01-27",
-   "return": "2027-02-10",
-   "price": 166.0,
-   "airline": "TO",
-   "flight": "3481",
-   "baseline": 230,
+   "airport": "VCE",
+   "airport_name": "Venice",
+   "depart": "2027-05-28",
+   "return": "2027-05-31",
+   "price": 160.0,
+   "airline": "W4",
+   "flight": "6718",
+   "baseline": 199,
    "basis": "history",
-   "discount": 0.278,
-   "link": "https://www.aviasales.com/search/TLV2701NCE10021?t=TO18010572001801068000000240TLVNCE18022446001802262600000240NCETLV_198e066173e32a6b52466f8fc9d2dcfd_13761&search_date=04122026&expected_price_uuid=01a23e66-976f-8040-2822-279da221dd95&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=cxOddxHsB4rnaaUCmDBUxw&expected_price_source=share&expected_price_currency=usd&expected_price=166",
+   "discount": 0.196,
+   "link": "https://www.aviasales.com/search/TLV2805VCE31051?t=W418115020001811512500000235TLVVCE18117414001811757900000215VCETLV_12fc705e8884d5b8ce62028658eac8fe_13338&search_date=05122026&expected_price_uuid=01a244e6-62f1-8030-6254-feb9388257f1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dflP9ifuCbLnGrjv3KLR9A&expected_price_source=share&expected_price_currency=usd&expected_price=160",
    "destinations": [
     {
-     "name": "Finale Ligure",
+     "name": "Kronplatz (Plan de Corones)",
      "country": "Italy",
+     "type": "lift",
+     "transfer": "~2h15 (INN)",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "airport": "SOF",
+   "airport_name": "Sofia",
+   "depart": "2027-06-20",
+   "return": "2027-06-26",
+   "price": 175.0,
+   "airline": "W6",
+   "flight": "4402",
+   "baseline": 216,
+   "basis": "history",
+   "discount": 0.19,
+   "link": "https://www.aviasales.com/search/TLV2006SOF26061?t=W618134826001813492800000170TLVSOF18139887001813997700000150SOFTLV_cad9eb7ad763e381f4669ad74cb56da1_14625&search_date=05122026&expected_price_uuid=01a244b7-9aad-8031-6fd4-53b1baa0717c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eHmWryHJvKncZfyTznLiJQ&expected_price_source=share&expected_price_currency=usd&expected_price=175",
+   "destinations": [
+    {
+     "name": "Bansko",
+     "country": "Bulgaria",
+     "type": "lift",
+     "transfer": "~2h-2h15",
+     "notes": "Often cheap flights"
+    }
+   ]
+  },
+  {
+   "airport": "SOF",
+   "airport_name": "Sofia",
+   "depart": "2027-06-18",
+   "return": "2027-06-25",
+   "price": 176.0,
+   "airline": "W6",
+   "flight": "4402",
+   "baseline": 216,
+   "basis": "history",
+   "discount": 0.185,
+   "link": "https://www.aviasales.com/search/TLV1806SOF25061?t=W618133098001813320000000170TLVSOF18139023001813911300000150SOFTLV_02eb83453e2766f61003fea8a1d761e2_14620&search_date=02122026&expected_price_uuid=01a23533-53ed-8040-2dd1-06a566d117c8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nhXfQoqfxstWr4qemENVWw&expected_price_source=share&expected_price_currency=usd&expected_price=176",
+   "destinations": [
+    {
+     "name": "Bansko",
+     "country": "Bulgaria",
+     "type": "lift",
+     "transfer": "~2h-2h15",
+     "notes": "Often cheap flights"
+    }
+   ]
+  },
+  {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-06-22",
+   "return": "2027-06-30",
+   "price": 387.0,
+   "airline": "LY",
+   "flight": "7710",
+   "baseline": 462,
+   "basis": "history",
+   "discount": 0.162,
+   "link": "https://www.aviasales.com/search/TLV2206BCN30061?t=LY18136869001813700100000280TLVBCN18143511001814370000000255BCNTLV_a970af09eabfb3bd951872eb3c7cd018_32224&search_date=05122026&expected_price_uuid=01a24457-6129-8031-6400-74a8b6f82971&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RoGcmRR02R67QHIVN0GIDA&expected_price_source=share&expected_price_currency=usd&expected_price=387",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
      "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
     }
    ]
   },
@@ -116,9 +205,9 @@
    "price": 168.0,
    "airline": "W4",
    "flight": "6718",
-   "baseline": 204,
+   "baseline": 199,
    "basis": "history",
-   "discount": 0.176,
+   "discount": 0.156,
    "link": "https://www.aviasales.com/search/TLV2405VCE28051?t=W418111564001811166900000235TLVVCE18114822001811498700000215VCETLV_7d072bf65f44cfd11445652d268bfc27_13990&search_date=02122026&expected_price_uuid=01a23695-0abf-8031-601d-091bd54c8006&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=no-iIGw4s1uas2HqauDXVA&expected_price_source=share&expected_price_currency=usd&expected_price=168",
    "destinations": [
     {
@@ -153,6 +242,50 @@
    ]
   },
   {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-01-31",
+   "return": "2027-02-09",
+   "price": 98.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 115,
+   "basis": "history",
+   "discount": 0.148,
+   "link": "https://www.aviasales.com/search/TLV3101MXP09021?t=W418014217001801434000000265TLVMXP18021492001802166900000235MXPTLV_e9b546e27cbb646b10d043cf9e570d18_8131&search_date=04122026&expected_price_uuid=01a241a6-1c51-8030-a0f4-2d3339bb0684&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MaaL4US8r250SmXh4UG5Qg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=98",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-19",
+   "return": "2027-02-24",
+   "price": 98.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 115,
+   "basis": "history",
+   "discount": 0.148,
+   "link": "https://www.aviasales.com/search/TLV1902MXP24021?t=W418030633001803075600000265TLVMXP18034452001803462900000235MXPTLV_e31b59c535105df7e64cc3323297f57e_8163&search_date=05122026&expected_price_uuid=01a2462b-eb25-8030-2d17-3a4d5bd25ae4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4jRQ3CLNfqtDB9-RnXQYHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=98",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
    "airport": "ZRH",
    "airport_name": "Zurich",
    "depart": "2027-09-02",
@@ -160,9 +293,9 @@
    "price": 277.0,
    "airline": "LX",
    "flight": "253",
-   "baseline": 326,
+   "baseline": 324,
    "basis": "history",
-   "discount": 0.15,
+   "discount": 0.145,
    "link": "https://www.aviasales.com/search/TLV0209ZRH10091?t=LX18199089001819920900000260TLVZRH18206160001820633700000235ZRHTLV_2ddfc299df1ef69983e80cb6f2cc0fbd_22954&search_date=02122026&expected_price_uuid=01a23558-2189-8031-24fb-c49c999fb17a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5ByVTlIpJL90di0Jx1eEuw&expected_price_source=share&expected_price_currency=usd&expected_price=277",
    "destinations": [
     {
@@ -175,17 +308,39 @@
    ]
   },
   {
+   "airport": "KRK",
+   "airport_name": "Krakow",
+   "depart": "2027-05-27",
+   "return": "2027-06-10",
+   "price": 222.0,
+   "airline": "W6",
+   "flight": "1996",
+   "baseline": 259,
+   "basis": "history",
+   "discount": 0.143,
+   "link": "https://www.aviasales.com/search/TLV2705KRK10061?t=W618114159001811425800000225TLVKRK18126060001812622200000210KRKTLV_f473442751f21191b4fe1c7d6c898548_18546&search_date=04122026&expected_price_uuid=01a242a1-75ff-8031-6a16-7b2eee8c7ecc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_EUk5rPn4KNeDX3ffe0SvA&expected_price_source=share&expected_price_currency=usd&expected_price=222",
+   "destinations": [
+    {
+     "name": "Szczyrk",
+     "country": "Poland",
+     "type": "lift",
+     "transfer": "~1h-1h15 (KTW)",
+     "notes": "Your list"
+    }
+   ]
+  },
+  {
    "airport": "BCN",
    "airport_name": "Barcelona",
    "depart": "2027-04-01",
    "return": "2027-04-11",
-   "price": 340.0,
+   "price": 335.0,
    "airline": "LY",
    "flight": "391",
    "baseline": 384,
    "basis": "history",
-   "discount": 0.115,
-   "link": "https://www.aviasales.com/search/TLV0104BCN11041?t=LY18066021001806615300000280TLVBCN18074802001807499100000255BCNTLV_9a3be622d025bcbfd8b7372d11604f8c_28218&search_date=02122026&expected_price_uuid=01a236f4-bc49-8031-20ec-42d183610f49&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5y_kKOl2THjNpAOqMVffww&expected_price_source=share&expected_price_currency=usd&expected_price=340",
+   "discount": 0.128,
+   "link": "https://www.aviasales.com/search/TLV0104BCN11041?t=LY18066021001806615300000280TLVBCN18074802001807499100000255BCNTLV_9a3be622d025bcbfd8b7372d11604f8c_27902&search_date=05122026&expected_price_uuid=01a24521-cc65-8040-234d-08a1910a436a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5y_kKOl2THjNpAOqMVffww&expected_price_source=share&expected_price_currency=usd&expected_price=335",
    "destinations": [
     {
      "name": "Girona",
@@ -197,46 +352,90 @@
    ]
   },
   {
-   "airport": "VCE",
-   "airport_name": "Venice",
-   "depart": "2027-05-12",
-   "return": "2027-05-19",
-   "price": 181.0,
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-25",
+   "return": "2027-03-03",
+   "price": 101.0,
    "airline": "W4",
-   "flight": "6718",
-   "baseline": 204,
+   "flight": "6404",
+   "baseline": 115,
    "basis": "history",
-   "discount": 0.113,
-   "link": "https://www.aviasales.com/search/TLV1205VCE19051?t=W418101196001810130100000235TLVVCE18107046001810721100000215VCETLV_6adcf112d533c6282c244d104205f770_14849&search_date=29112026&expected_price_uuid=01a228dc-8306-8030-23b0-876186253ce5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EP8LAf2W9D_rY9-A5qh6vw&expected_price_source=share&expected_price_currency=usd&expected_price=181",
+   "discount": 0.122,
+   "link": "https://www.aviasales.com/search/TLV2502MXP03031?t=W418035817001803594000000265TLVMXP18040500001804067700000235MXPTLV_e0d034fd69065b24687377da42bb4bd8_8418&search_date=05122026&expected_price_uuid=01a243c3-2853-8031-6578-54d404d207ed&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=101",
    "destinations": [
     {
-     "name": "Kronplatz (Plan de Corones)",
+     "name": "Finale Ligure",
      "country": "Italy",
-     "type": "lift",
-     "transfer": "~2h15 (INN)",
-     "notes": ""
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
   {
-   "airport": "KRK",
-   "airport_name": "Krakow",
-   "depart": "2027-05-16",
-   "return": "2027-05-20",
-   "price": 244.0,
-   "airline": "W6",
-   "flight": "1996",
-   "baseline": 274,
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-06-21",
+   "return": "2027-06-28",
+   "price": 413.0,
+   "airline": "LY",
+   "flight": "7710",
+   "baseline": 462,
    "basis": "history",
-   "discount": 0.109,
-   "link": "https://www.aviasales.com/search/TLV1605KRK20051?t=W618104655001810475400000225TLVKRK18107916001810807800000210KRKTLV_252a2a88458c20819eabde7eeb1739ab_20040&search_date=28112026&expected_price_uuid=01a22094-009d-8030-6cec-24ef44aa4cb0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OzCVG0mEWMmoGwP40spx9Q&expected_price_source=share&expected_price_currency=usd&expected_price=244",
+   "discount": 0.106,
+   "link": "https://www.aviasales.com/search/TLV2106BCN28061?t=LY18136005001813613700000280TLVBCN18142227001814241600000255BCNTLV_9d3970be8fc9f8c1195c5e2506b5e4f1_34296&search_date=04122026&expected_price_uuid=01a241fb-7474-8030-aaf5-4a8508d3e7f0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=71eZrh-6CsdZbhn9fa0kVA&expected_price_source=share&expected_price_currency=usd&expected_price=413",
    "destinations": [
     {
-     "name": "Szczyrk",
-     "country": "Poland",
-     "type": "lift",
-     "transfer": "~1h-1h15 (KTW)",
-     "notes": "Your list"
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
+    }
+   ]
+  },
+  {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-01-14",
+   "return": "2027-01-19",
+   "price": 308.0,
+   "airline": "BZ",
+   "flight": "252",
+   "baseline": 344,
+   "basis": "history",
+   "discount": 0.105,
+   "link": "https://www.aviasales.com/search/TLV1401BCN19011?t=BZ17999211001799934300000280TLVBCN18003699001800388800000255BCNTLV_b88562c9dc2efdb50287251d560c0e33_25730&search_date=04122026&expected_price_uuid=01a24277-f44a-8031-2ba2-65f9872ecb69&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AE4Ricm5phd7pmsbGJ8ymQ&expected_price_source=share&expected_price_currency=usd&expected_price=308",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2026-12-27",
+   "return": "2026-12-31",
+   "price": 100.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 112,
+   "basis": "history",
+   "discount": 0.103,
+   "link": "https://www.aviasales.com/search/TLV2712MXP31121?t=W417983977001798410000000265TLVMXP17987223001798740000000235MXPTLV_61ad95761c4bcfdf800922013410cb0f_8337&search_date=04122026&expected_price_uuid=01a24312-0a6c-8030-ecb5-379af5294b42&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PfRt1VO3587wwQ6sqypZ-g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=100",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
@@ -263,6 +462,50 @@
    ]
   },
   {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-02-02",
+   "return": "2027-02-10",
+   "price": 303.0,
+   "airline": "BZ",
+   "flight": "252",
+   "baseline": 337,
+   "basis": "history",
+   "discount": 0.101,
+   "link": "https://www.aviasales.com/search/TLV0202BCN10021?t=BZ18015627001801575900000280TLVBCN18022707001802289600000255BCNTLV_0d62c0f26a99718efaa861f8234e8831_25232&search_date=05122026&expected_price_uuid=01a245c6-1fe1-8030-ad60-7b5efe90aeaf&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jmllRZQDnt3VBwyD27OZtQ&expected_price_source=share&expected_price_currency=usd&expected_price=303",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-18",
+   "return": "2027-02-21",
+   "price": 104.0,
+   "airline": "W4",
+   "flight": "6406",
+   "baseline": 115,
+   "basis": "history",
+   "discount": 0.096,
+   "link": "https://www.aviasales.com/search/TLV1802MXP21021?t=W418029478001802960100000265TLVMXP18031860001803203700000235MXPTLV_18386d3baa56eeda3297e8ff4993b078_8638&search_date=04122026&expected_price_uuid=01a24151-8239-8030-6e44-6d460bb9fd5a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Mrng03OwQ4cRCYIMSUBvAg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=104",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
    "airport": "FRA",
    "airport_name": "Frankfurt",
    "depart": "2027-10-23",
@@ -285,17 +528,39 @@
    ]
   },
   {
+   "airport": "VCE",
+   "airport_name": "Venice",
+   "depart": "2027-05-12",
+   "return": "2027-05-19",
+   "price": 181.0,
+   "airline": "W4",
+   "flight": "6718",
+   "baseline": 199,
+   "basis": "history",
+   "discount": 0.09,
+   "link": "https://www.aviasales.com/search/TLV1205VCE19051?t=W418101196001810130100000235TLVVCE18107046001810721100000215VCETLV_6adcf112d533c6282c244d104205f770_14849&search_date=29112026&expected_price_uuid=01a228dc-8306-8030-23b0-876186253ce5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EP8LAf2W9D_rY9-A5qh6vw&expected_price_source=share&expected_price_currency=usd&expected_price=181",
+   "destinations": [
+    {
+     "name": "Kronplatz (Plan de Corones)",
+     "country": "Italy",
+     "type": "lift",
+     "transfer": "~2h15 (INN)",
+     "notes": ""
+    }
+   ]
+  },
+  {
    "airport": "BCN",
    "airport_name": "Barcelona",
-   "depart": "2027-06-23",
-   "return": "2027-06-30",
-   "price": 418.0,
-   "airline": "LY",
-   "flight": "7710",
+   "depart": "2027-06-06",
+   "return": "2027-06-10",
+   "price": 421.0,
+   "airline": "IZ",
+   "flight": "271",
    "baseline": 462,
    "basis": "history",
-   "discount": 0.095,
-   "link": "https://www.aviasales.com/search/TLV2306BCN30061?t=LY18137733001813786500000280TLVBCN18143511001814370000000255BCNTLV_1829be7a5c6a997188bf30188996906e_34611&search_date=03122026&expected_price_uuid=01a23d54-3ff1-8030-6cc5-72a176d174fc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4tBCswg5fS1BZLkzT2NdDA&expected_price_source=share&expected_price_currency=usd&expected_price=418",
+   "discount": 0.089,
+   "link": "https://www.aviasales.com/search/TLV0606BCN10061?t=IZ18123000001812313200000280TLVBCN18126231001812642000000255BCNTLV_2e01268f602f1d97b0d6a2a903153c68_35096&search_date=05122026&expected_price_uuid=01a245c9-eb41-8030-6069-4672ab69e744&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iJNXwpe9xwYUG_lWl_PkzQ&expected_price_source=share&expected_price_currency=usd&expected_price=421",
    "destinations": [
     {
      "name": "Girona",
@@ -307,17 +572,39 @@
    ]
   },
   {
+   "airport": "VIE",
+   "airport_name": "Vienna",
+   "depart": "2027-05-23",
+   "return": "2027-06-03",
+   "price": 285.0,
+   "airline": "OS",
+   "flight": "0082",
+   "baseline": 311,
+   "basis": "history",
+   "discount": 0.084,
+   "link": "https://www.aviasales.com/search/TLV2305VIE03061?t=OS18110976001811107500000225TLVVIE18120183001812033900000200VIETLV_1ba4bfc10edb88d9da5a723cad6fa43c_23781&search_date=05122026&expected_price_uuid=01a24512-69be-8030-ac1a-e10226013806&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hsbPe8yf6ICBErqJiU-FGQ&expected_price_source=share&expected_price_currency=usd&expected_price=285",
+   "destinations": [
+    {
+     "name": "Kalnica Bike Park",
+     "country": "Slovakia",
+     "type": "lift",
+     "transfer": "verify (~1h45-2h)",
+     "notes": "Your list, check transfer from airport"
+    }
+   ]
+  },
+  {
    "airport": "MXP",
    "airport_name": "Milan Malpensa",
-   "depart": "2027-01-13",
-   "return": "2027-01-18",
-   "price": 105.0,
+   "depart": "2027-01-09",
+   "return": "2027-01-14",
+   "price": 106.0,
    "airline": "W4",
    "flight": "6404",
    "baseline": 115,
    "basis": "history",
-   "discount": 0.087,
-   "link": "https://www.aviasales.com/search/TLV1301MXP18011?t=W417998665001799878800000265TLVMXP18002484001800266100000235MXPTLV_fc9752e9806352a84a5944b2a2cf1abf_8700&search_date=03122026&expected_price_uuid=01a23d24-dea5-8030-626a-578ead26a2c9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4jRQ3CLNfqtDB9-RnXQYHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=105",
+   "discount": 0.078,
+   "link": "https://www.aviasales.com/search/TLV0901MXP14011?t=W417995209001799533200000265TLVMXP17999028001799920500000235MXPTLV_4b88834ee9f21dfa27c4babee1b4c6cb_8814&search_date=04122026&expected_price_uuid=01a242d5-01b7-8031-6cd5-f0c82893407c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4jRQ3CLNfqtDB9-RnXQYHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=106",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -332,14 +619,36 @@
    "airport": "BCN",
    "airport_name": "Barcelona",
    "depart": "2027-06-22",
-   "return": "2027-06-30",
-   "price": 423.0,
+   "return": "2027-06-28",
+   "price": 426.0,
    "airline": "LY",
    "flight": "7710",
    "baseline": 462,
    "basis": "history",
-   "discount": 0.084,
-   "link": "https://www.aviasales.com/search/TLV2206BCN30061?t=LY18136869001813700100000280TLVBCN18143511001814370000000255BCNTLV_a970af09eabfb3bd951872eb3c7cd018_35040&search_date=03122026&expected_price_uuid=01a23cef-8a20-8031-6cee-0bbe917f5a85&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RoGcmRR02R67QHIVN0GIDA&expected_price_source=share&expected_price_currency=usd&expected_price=423",
+   "discount": 0.078,
+   "link": "https://www.aviasales.com/search/TLV2206BCN28061?t=LY18136869001813700100000280TLVBCN18142227001814241600000255BCNTLV_5fc6caecd5e67cc3312a2b0ed728b368_35558&search_date=04122026&expected_price_uuid=01a24233-33f6-8031-2487-217c2c5fe359&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D9mMsxvpwy1-IxRQSv4ymw&expected_price_source=share&expected_price_currency=usd&expected_price=426",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
+    }
+   ]
+  },
+  {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-06-23",
+   "return": "2027-06-30",
+   "price": 426.0,
+   "airline": "LY",
+   "flight": "7710",
+   "baseline": 462,
+   "basis": "history",
+   "discount": 0.078,
+   "link": "https://www.aviasales.com/search/TLV2306BCN30061?t=LY18137733001813786500000280TLVBCN18143511001814370000000255BCNTLV_1829be7a5c6a997188bf30188996906e_35303&search_date=04122026&expected_price_uuid=01a24057-8649-8031-274e-0d1e789293b5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4tBCswg5fS1BZLkzT2NdDA&expected_price_source=share&expected_price_currency=usd&expected_price=426",
    "destinations": [
     {
      "name": "Girona",
@@ -375,15 +684,15 @@
   {
    "airport": "MXP",
    "airport_name": "Milan Malpensa",
-   "depart": "2027-03-11",
-   "return": "2027-03-15",
-   "price": 117.0,
+   "depart": "2027-01-07",
+   "return": "2027-01-10",
+   "price": 107.0,
    "airline": "W4",
    "flight": "6404",
-   "baseline": 126,
+   "baseline": 115,
    "basis": "history",
-   "discount": 0.071,
-   "link": "https://www.aviasales.com/search/TLV1103MXP15031?t=W418047913001804803600000265TLVMXP18050868001805104500000235MXPTLV_3d81c34ae84c3bfc56806110ba00b941_9582&search_date=28112026&expected_price_uuid=01a22370-9e24-8030-6490-890b08c1c253&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPx_vxOleWvmY0AJ8RN0rg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=117",
+   "discount": 0.07,
+   "link": "https://www.aviasales.com/search/TLV0701MXP10011?t=W417993481001799360400000265TLVMXP17995572001799574900000235MXPTLV_843b3377579c2181ab824a6ee7cfe6c5_8885&search_date=04122026&expected_price_uuid=01a24187-b710-8030-6fc7-29e65eb7a66c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BkL-EidzSnKZLW5RGKoOVg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=107",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -439,39 +748,83 @@
    ]
   },
   {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-03-18",
-   "return": "2027-03-25",
-   "price": 341.0,
-   "airline": "BZ",
-   "flight": "252",
-   "baseline": 364,
+   "airport": "VIE",
+   "airport_name": "Vienna",
+   "depart": "2027-08-05",
+   "return": "2027-08-09",
+   "price": 446.0,
+   "airline": "LY",
+   "flight": "363",
+   "baseline": 476,
    "basis": "history",
-   "discount": 0.064,
-   "link": "https://www.aviasales.com/search/TLV1803BCN25031?t=BZ18053643001805377500000280TLVBCN18059832001806001800000250BCNTLV_fb79234aba29050f2e0a06dd57223e35_28164&search_date=01122026&expected_price_uuid=01a230da-f571-8030-61a0-dbe2a169ea8e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vkvXdaTwln_P-4Ies6Z90A&expected_price_source=share&expected_price_currency=usd&expected_price=341",
+   "discount": 0.063,
+   "link": "https://www.aviasales.com/search/TLV0508VIE09081?t=LY18174873001817497200000225TLVVIE18178473001817862900000200VIETLV_c529e86d6a7940b81ab964e9381abd23_37159&search_date=04122026&expected_price_uuid=01a24363-e315-8030-a0a1-c2d8de92427f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cg-TPlQK3UyDuHwfsrYf-A&expected_price_source=share&expected_price_currency=usd&expected_price=446",
    "destinations": [
     {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
+     "name": "Kalnica Bike Park",
+     "country": "Slovakia",
+     "type": "lift",
+     "transfer": "verify (~1h45-2h)",
+     "notes": "Your list, check transfer from airport"
     }
    ]
   },
   {
    "airport": "MXP",
    "airport_name": "Milan Malpensa",
-   "depart": "2026-12-21",
-   "return": "2026-12-31",
-   "price": 105.0,
+   "depart": "2027-02-22",
+   "return": "2027-02-28",
+   "price": 108.0,
    "airline": "W4",
    "flight": "6404",
-   "baseline": 112,
+   "baseline": 115,
    "basis": "history",
-   "discount": 0.062,
-   "link": "https://www.aviasales.com/search/TLV2112MXP31121?t=W417978793001797891600000265TLVMXP17986932001798710900000235MXPTLV_7c17b54ad37a70ca1d96cbbb771083a6_8705&search_date=01122026&expected_price_uuid=01a2334e-5c16-8031-6379-a73d024ec023&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3nHNDOMq7hABuBeOmKA2tA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=105",
+   "discount": 0.061,
+   "link": "https://www.aviasales.com/search/TLV2202MXP28021?t=W418033225001803334800000265TLVMXP18037908001803808500000235MXPTLV_ce0c2451810ad259f9f9d6603250cd41_8955&search_date=04122026&expected_price_uuid=01a23fdb-2010-8030-2fd3-a26b22e3ff07&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=108",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-19",
+   "return": "2027-02-23",
+   "price": 108.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 115,
+   "basis": "history",
+   "discount": 0.061,
+   "link": "https://www.aviasales.com/search/TLV1902MXP23021?t=W418030633001803075600000265TLVMXP18033588001803376500000235MXPTLV_8a5fec8fd9aa1dd0c9a637a55769b31b_9006&search_date=04122026&expected_price_uuid=01a24200-00d1-8031-6ffe-afd4dc269892&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPx_vxOleWvmY0AJ8RN0rg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=108",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-19",
+   "return": "2027-02-25",
+   "price": 108.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 115,
+   "basis": "history",
+   "discount": 0.061,
+   "link": "https://www.aviasales.com/search/TLV1902MXP25021?t=W418030633001803075600000265TLVMXP18035316001803549300000235MXPTLV_8f8bbdc2d3eec0162b2fdb732dbed5a0_9006&search_date=04122026&expected_price_uuid=01a24217-9b67-8031-2b5c-a7b2e644abe6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=108",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -516,6 +869,94 @@
    "basis": "history",
    "discount": 0.061,
    "link": "https://www.aviasales.com/search/TLV1301BCN19011?t=BZ17998347001799847900000280TLVBCN18003699001800388800000255BCNTLV_93852506d1efd05a9f90d25f10224c38_26754&search_date=03122026&expected_price_uuid=01a23dad-c4b8-8030-ed62-0c143e6c7ce1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fb9EDvuAbQG4YmA4rlgrsw&expected_price_source=share&expected_price_currency=usd&expected_price=323",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-03-11",
+   "return": "2027-03-15",
+   "price": 117.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 124,
+   "basis": "history",
+   "discount": 0.06,
+   "link": "https://www.aviasales.com/search/TLV1103MXP15031?t=W418047913001804803600000265TLVMXP18050868001805104500000235MXPTLV_3d81c34ae84c3bfc56806110ba00b941_9582&search_date=28112026&expected_price_uuid=01a22370-9e24-8030-6490-890b08c1c253&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPx_vxOleWvmY0AJ8RN0rg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=117",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2026-12-21",
+   "return": "2026-12-31",
+   "price": 105.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 112,
+   "basis": "history",
+   "discount": 0.058,
+   "link": "https://www.aviasales.com/search/TLV2112MXP31121?t=W417978793001797891600000265TLVMXP17986932001798710900000235MXPTLV_7c17b54ad37a70ca1d96cbbb771083a6_8705&search_date=01122026&expected_price_uuid=01a2334e-5c16-8031-6379-a73d024ec023&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3nHNDOMq7hABuBeOmKA2tA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=105",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2026-12-21",
+   "return": "2027-01-04",
+   "price": 105.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 112,
+   "basis": "history",
+   "discount": 0.058,
+   "link": "https://www.aviasales.com/search/TLV2112MXP04011?t=W417978793001797891600000265TLVMXP17990388001799056500000235MXPTLV_2141c5a41a17284cdeeba53e541d4348_8718&search_date=04122026&expected_price_uuid=01a241c3-f7e4-8031-6d90-4dca179ac950&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CefKNBAEF-oWkPL3Q24vBg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=105",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-03-18",
+   "return": "2027-03-25",
+   "price": 341.0,
+   "airline": "BZ",
+   "flight": "252",
+   "baseline": 362,
+   "basis": "history",
+   "discount": 0.058,
+   "link": "https://www.aviasales.com/search/TLV1803BCN25031?t=BZ18053643001805377500000280TLVBCN18059832001806001800000250BCNTLV_fb79234aba29050f2e0a06dd57223e35_28164&search_date=01122026&expected_price_uuid=01a230da-f571-8030-61a0-dbe2a169ea8e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vkvXdaTwln_P-4Ies6Z90A&expected_price_source=share&expected_price_currency=usd&expected_price=341",
    "destinations": [
     {
      "name": "Girona",
@@ -573,15 +1014,15 @@
   {
    "airport": "MXP",
    "airport_name": "Milan Malpensa",
-   "depart": "2027-01-19",
-   "return": "2027-01-26",
+   "depart": "2027-01-13",
+   "return": "2027-01-20",
    "price": 109.0,
    "airline": "W4",
    "flight": "6404",
    "baseline": 115,
    "basis": "history",
    "discount": 0.052,
-   "link": "https://www.aviasales.com/search/TLV1901MXP26011?t=W418003849001800397200000265TLVMXP18009396001800957300000235MXPTLV_66c7e55c2b634134bcd719f54502253f_9075&search_date=03122026&expected_price_uuid=01a23ab6-377c-8031-2667-688e6cf9d127&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=109",
+   "link": "https://www.aviasales.com/search/TLV1301MXP20011?t=W417998665001799878800000265TLVMXP18004212001800438900000235MXPTLV_95cbb0abadc9ba678b48ea17331564e9_9063&search_date=04122026&expected_price_uuid=01a2417b-3d60-8031-69ba-d979cbaa04b6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=109",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -595,15 +1036,37 @@
   {
    "airport": "MXP",
    "airport_name": "Milan Malpensa",
-   "depart": "2027-04-02",
-   "return": "2027-04-06",
-   "price": 224.0,
+   "depart": "2027-01-08",
+   "return": "2027-01-14",
+   "price": 109.0,
    "airline": "W4",
-   "flight": "6434",
-   "baseline": 236,
+   "flight": "6404",
+   "baseline": 115,
    "basis": "history",
-   "discount": 0.051,
-   "link": "https://www.aviasales.com/search/TLV0204MXP06041?t=W418066921001806703800000255TLVMXP18070167001807034400000235MXPTLV_76090e097d6b641432f8c5b7667a26cd_18664&search_date=03122026&expected_price_uuid=01a23a8e-e45a-8030-e1ee-e0085d9a2423&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5EpzbFR32YUbOpHZUJTiOQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=224",
+   "discount": 0.052,
+   "link": "https://www.aviasales.com/search/TLV0801MXP14011?t=W417994345001799446800000265TLVMXP17999028001799920500000235MXPTLV_ca32e91b80b455ee6da89c9bb340f11d_9126&search_date=04122026&expected_price_uuid=01a242d4-d3c3-8030-6c8f-c5adb15b7068&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=109",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-13",
+   "return": "2027-02-20",
+   "price": 109.0,
+   "airline": "W4",
+   "flight": "6406",
+   "baseline": 115,
+   "basis": "history",
+   "discount": 0.052,
+   "link": "https://www.aviasales.com/search/TLV1302MXP20021?t=W418025158001802528100000265TLVMXP18030996001803117300000235MXPTLV_c1fa19fa199a92566fb964bc500996b1_9098&search_date=05122026&expected_price_uuid=01a2462b-0c8b-8030-afe7-4f9b493bbd20&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sGm-RflInznjwPKMfLxw4A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=109",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -637,6 +1100,28 @@
    ]
   },
   {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-07-26",
+   "return": "2027-07-29",
+   "price": 503.0,
+   "airline": "LY",
+   "flight": "7710",
+   "baseline": 528,
+   "basis": "history",
+   "discount": 0.047,
+   "link": "https://www.aviasales.com/search/TLV2607BCN29071?t=LY18166245001816637700000280TLVBCN18168567001816875600000255BCNTLV_d28b1866137acf17a15f5345c3b9af7c_41975&search_date=04122026&expected_price_uuid=01a24364-5074-8030-2a0b-6317cf229d29&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h6r5RNxGHGdHbQHLVQV0pQ&expected_price_source=share&expected_price_currency=usd&expected_price=503",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
+    }
+   ]
+  },
+  {
    "airport": "DUS",
    "airport_name": "Dusseldorf",
    "depart": "2027-08-12",
@@ -659,24 +1144,24 @@
    ]
   },
   {
-   "airport": "FRA",
-   "airport_name": "Frankfurt",
-   "depart": "2027-05-21",
-   "return": "2027-05-25",
-   "price": 333.0,
-   "airline": "DE",
-   "flight": "4309",
-   "baseline": 348,
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-01-25",
+   "return": "2027-02-01",
+   "price": 110.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 115,
    "basis": "history",
-   "discount": 0.044,
-   "link": "https://www.aviasales.com/search/TLV2105FRA25051?t=DE18108798001810892400000270TLVFRA18112557001811275800000275FRATLV_3b8023169d24c7d62d73aed24b662c5b_27590&search_date=02122026&expected_price_uuid=01a23548-8fba-8030-e90b-73c0863ff29c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0U171YSsQbmwBZio_l2W1Q&expected_price_source=share&expected_price_currency=usd&expected_price=333",
+   "discount": 0.043,
+   "link": "https://www.aviasales.com/search/TLV2501MXP01021?t=W418009033001800915600000265TLVMXP18014580001801475700000235MXPTLV_e60d0a712d6b9814de0b443c8548f341_9183&search_date=05122026&expected_price_uuid=01a24624-fcc8-8031-2b9d-6dca1671c3e6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=110",
    "destinations": [
     {
-     "name": "Winterberg",
-     "country": "Germany",
-     "type": "lift",
-     "transfer": "~2h (DTM/DUS)",
-     "notes": ""
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
@@ -703,6 +1188,72 @@
    ]
   },
   {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-08",
+   "return": "2027-02-14",
+   "price": 110.0,
+   "airline": "W4",
+   "flight": "6406",
+   "baseline": 115,
+   "basis": "history",
+   "discount": 0.043,
+   "link": "https://www.aviasales.com/search/TLV0802MXP14021?t=W418020838001802096100000265TLVMXP18025812001802598900000235MXPTLV_b4dda39766df860576744a06a170e871_9183&search_date=05122026&expected_price_uuid=01a24629-5051-8031-6502-6d726fb5cf92&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GN0-Vp9E36tLOm1IKmh9-A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=110",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-04-02",
+   "return": "2027-04-06",
+   "price": 224.0,
+   "airline": "W4",
+   "flight": "6434",
+   "baseline": 234,
+   "basis": "history",
+   "discount": 0.041,
+   "link": "https://www.aviasales.com/search/TLV0204MXP06041?t=W418066921001806703800000255TLVMXP18070167001807034400000235MXPTLV_76090e097d6b641432f8c5b7667a26cd_18664&search_date=03122026&expected_price_uuid=01a23a8e-e45a-8030-e1ee-e0085d9a2423&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5EpzbFR32YUbOpHZUJTiOQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=224",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "FRA",
+   "airport_name": "Frankfurt",
+   "depart": "2027-05-21",
+   "return": "2027-05-25",
+   "price": 333.0,
+   "airline": "DE",
+   "flight": "4309",
+   "baseline": 347,
+   "basis": "history",
+   "discount": 0.04,
+   "link": "https://www.aviasales.com/search/TLV2105FRA25051?t=DE18108798001810892400000270TLVFRA18112557001811275800000275FRATLV_3b8023169d24c7d62d73aed24b662c5b_27590&search_date=02122026&expected_price_uuid=01a23548-8fba-8030-e90b-73c0863ff29c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0U171YSsQbmwBZio_l2W1Q&expected_price_source=share&expected_price_currency=usd&expected_price=333",
+   "destinations": [
+    {
+     "name": "Winterberg",
+     "country": "Germany",
+     "type": "lift",
+     "transfer": "~2h (DTM/DUS)",
+     "notes": ""
+    }
+   ]
+  },
+  {
    "airport": "FRA",
    "airport_name": "Frankfurt",
    "depart": "2027-05-28",
@@ -710,9 +1261,9 @@
    "price": 334.0,
    "airline": "DE",
    "flight": "4309",
-   "baseline": 348,
+   "baseline": 347,
    "basis": "history",
-   "discount": 0.042,
+   "discount": 0.037,
    "link": "https://www.aviasales.com/search/TLV2805FRA01061?t=DE18114846001811497200000270TLVFRA18118605001811880600000275FRATLV_3779775f33c3b9dd8751ddf2611a9c1e_27683&search_date=02122026&expected_price_uuid=01a2355f-76ed-8031-63b3-ca13fdae68e4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0U171YSsQbmwBZio_l2W1Q&expected_price_source=share&expected_price_currency=usd&expected_price=334",
    "destinations": [
     {
@@ -725,39 +1276,17 @@
    ]
   },
   {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-06-22",
-   "return": "2027-06-28",
-   "price": 443.0,
-   "airline": "LY",
-   "flight": "7710",
-   "baseline": 462,
-   "basis": "history",
-   "discount": 0.041,
-   "link": "https://www.aviasales.com/search/TLV2206BCN28061?t=LY18136869001813700100000280TLVBCN18142227001814241600000255BCNTLV_5fc6caecd5e67cc3312a2b0ed728b368_36643&search_date=03122026&expected_price_uuid=01a23dcc-e1e0-8030-6ace-ee9169b97597&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D9mMsxvpwy1-IxRQSv4ymw&expected_price_source=share&expected_price_currency=usd&expected_price=443",
-   "destinations": [
-    {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
    "airport": "MXP",
    "airport_name": "Milan Malpensa",
-   "depart": "2027-03-04",
-   "return": "2027-03-08",
-   "price": 121.0,
+   "depart": "2027-01-01",
+   "return": "2027-01-08",
+   "price": 111.0,
    "airline": "W4",
    "flight": "6404",
-   "baseline": 126,
+   "baseline": 115,
    "basis": "history",
-   "discount": 0.04,
-   "link": "https://www.aviasales.com/search/TLV0403MXP08031?t=W418041865001804198800000265TLVMXP18044820001804499700000235MXPTLV_8cf0661663dfbe56224d389f3437d6f9_9915&search_date=28112026&expected_price_uuid=01a223da-bf6e-8030-a35d-39e916b2e123&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPx_vxOleWvmY0AJ8RN0rg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=121",
+   "discount": 0.035,
+   "link": "https://www.aviasales.com/search/TLV0101MXP08011?t=W417988297001798842000000265TLVMXP17994129001799431200000245MXPTLV_3cc437bb1997824238e3e72e170603cd_9268&search_date=05122026&expected_price_uuid=01a2461f-c667-8030-2a3a-12d24d5d21bc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q1cmC6DPsfFCCz1y7v0vEA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=111",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -769,46 +1298,90 @@
    ]
   },
   {
-   "airport": "VIE",
-   "airport_name": "Vienna",
-   "depart": "2027-05-23",
-   "return": "2027-06-03",
-   "price": 300.0,
-   "airline": "OS",
-   "flight": "0082",
-   "baseline": 311,
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-02-26",
+   "return": "2027-03-04",
+   "price": 111.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 115,
    "basis": "history",
    "discount": 0.035,
-   "link": "https://www.aviasales.com/search/TLV2305VIE03061?t=OS18110976001811107500000225TLVVIE18120174001812033300000205VIETLV_c21a273e24136577ed41ffb028184651_24953&search_date=03122026&expected_price_uuid=01a23ad1-6e08-8030-e90d-898bf45a2299&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=n-A9QBylGkhJzoXetwSEcw&expected_price_source=share&expected_price_currency=usd&expected_price=300",
+   "link": "https://www.aviasales.com/search/TLV2602MXP04031?t=W418036681001803680400000265TLVMXP18041364001804154100000235MXPTLV_11c13bc2bbe1da2c7f8b8183b9aa57c5_9268&search_date=05122026&expected_price_uuid=01a2462d-aa09-8030-2976-fda2d2740b69&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=111",
    "destinations": [
     {
-     "name": "Kalnica Bike Park",
-     "country": "Slovakia",
-     "type": "lift",
-     "transfer": "verify (~1h45-2h)",
-     "notes": "Your list, check transfer from airport"
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
   {
-   "airport": "VIE",
-   "airport_name": "Vienna",
-   "depart": "2027-04-03",
-   "return": "2027-04-10",
-   "price": 302.0,
-   "airline": "OS",
-   "flight": "0080",
-   "baseline": 312,
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2026-12-23",
+   "return": "2026-12-30",
+   "price": 108.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 112,
    "basis": "history",
-   "discount": 0.032,
-   "link": "https://www.aviasales.com/search/TLV0304VIE10041?t=OS18067662001806776100000225TLVVIE18073518001807367700000205VIETLV_19e76851822a8d7c575dee05ffbbf0b3_24811&search_date=28112026&expected_price_uuid=01a21f80-8418-8031-2a89-05a1a3860669&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JpQ0v1wpc4m-XgeaEZpW_g&expected_price_source=share&expected_price_currency=usd&expected_price=302",
+   "discount": 0.031,
+   "link": "https://www.aviasales.com/search/TLV2312MXP30121?t=W417980521001798064400000265TLVMXP17986068001798624500000235MXPTLV_9e287730d4fdf395009845098ead464a_9013&search_date=05122026&expected_price_uuid=01a2461d-2aa9-8031-220c-b5031324c746&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=108",
    "destinations": [
     {
-     "name": "Kalnica Bike Park",
-     "country": "Slovakia",
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "KRK",
+   "airport_name": "Krakow",
+   "depart": "2027-05-06",
+   "return": "2027-05-10",
+   "price": 251.0,
+   "airline": "W6",
+   "flight": "1996",
+   "baseline": 259,
+   "basis": "history",
+   "discount": 0.031,
+   "link": "https://www.aviasales.com/search/TLV0605KRK10051?t=W618096015001809611400000225TLVKRK18099276001809943800000210KRKTLV_b71e79b2066eb8cb2aad52aef7a65eaa_20928&search_date=04122026&expected_price_uuid=01a2431f-b8f9-8031-67e4-2013d451f5c0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OzCVG0mEWMmoGwP40spx9Q&expected_price_source=share&expected_price_currency=usd&expected_price=251",
+   "destinations": [
+    {
+     "name": "Szczyrk",
+     "country": "Poland",
      "type": "lift",
-     "transfer": "verify (~1h45-2h)",
-     "notes": "Your list, check transfer from airport"
+     "transfer": "~1h-1h15 (KTW)",
+     "notes": "Your list"
+    }
+   ]
+  },
+  {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-02-02",
+   "return": "2027-02-09",
+   "price": 327.0,
+   "airline": "BZ",
+   "flight": "252",
+   "baseline": 337,
+   "basis": "history",
+   "discount": 0.03,
+   "link": "https://www.aviasales.com/search/TLV0202BCN09021?t=BZ18015627001801575900000280TLVBCN18021843001802203200000255BCNTLV_07158d8efa1adb1985be2ae099f93025_27110&search_date=04122026&expected_price_uuid=01a2414e-cc65-8030-2b31-a849b7fa867f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M-liPhFLLePXlXahcPkNtg&expected_price_source=share&expected_price_currency=usd&expected_price=327",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
     }
    ]
   },
@@ -879,6 +1452,28 @@
    ]
   },
   {
+   "airport": "MXP",
+   "airport_name": "Milan Malpensa",
+   "depart": "2027-03-04",
+   "return": "2027-03-08",
+   "price": 121.0,
+   "airline": "W4",
+   "flight": "6404",
+   "baseline": 124,
+   "basis": "history",
+   "discount": 0.028,
+   "link": "https://www.aviasales.com/search/TLV0403MXP08031?t=W418041865001804198800000265TLVMXP18044820001804499700000235MXPTLV_8cf0661663dfbe56224d389f3437d6f9_9915&search_date=28112026&expected_price_uuid=01a223da-bf6e-8030-a35d-39e916b2e123&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPx_vxOleWvmY0AJ8RN0rg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=121",
+   "destinations": [
+    {
+     "name": "Finale Ligure",
+     "country": "Italy",
+     "type": "trail",
+     "transfer": "~1h15 (GOA)",
+     "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
    "airport": "MUC",
    "airport_name": "Munich",
    "depart": "2027-05-23",
@@ -901,6 +1496,28 @@
    ]
   },
   {
+   "airport": "BCN",
+   "airport_name": "Barcelona",
+   "depart": "2027-06-21",
+   "return": "2027-06-27",
+   "price": 449.0,
+   "airline": "LY",
+   "flight": "7710",
+   "baseline": 462,
+   "basis": "history",
+   "discount": 0.028,
+   "link": "https://www.aviasales.com/search/TLV2106BCN27061?t=LY18136005001813613700000280TLVBCN18140568001814075700000255BCNTLV_c35fc026be9a3dc8b042e014316e871b_37260&search_date=04122026&expected_price_uuid=01a240b9-7bcb-8030-6e9f-0f96e6d5bba4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Nv4lGBxQCWsZrZEHXNj6pw&expected_price_source=share&expected_price_currency=usd&expected_price=449",
+   "destinations": [
+    {
+     "name": "Girona",
+     "country": "Spain",
+     "type": "trail",
+     "transfer": "~1h (GRO), ~1h30 (BCN)",
+     "notes": "Mild winters, shuttle and trail riding"
+    }
+   ]
+  },
+  {
    "airport": "MXP",
    "airport_name": "Milan Malpensa",
    "depart": "2027-01-08",
@@ -911,7 +1528,7 @@
    "baseline": 115,
    "basis": "history",
    "discount": 0.026,
-   "link": "https://www.aviasales.com/search/TLV0801MXP13011?t=W417994345001799446800000265TLVMXP17998164001799834100000235MXPTLV_823c70bdae32e5f2d8c537e0db7e9e40_9330&search_date=03122026&expected_price_uuid=01a23ab2-f50e-8030-67ec-3b2e137710f3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4jRQ3CLNfqtDB9-RnXQYHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112",
+   "link": "https://www.aviasales.com/search/TLV0801MXP13011?t=W417994345001799446800000265TLVMXP17998164001799834100000235MXPTLV_823c70bdae32e5f2d8c537e0db7e9e40_9353&search_date=05122026&expected_price_uuid=01a2450b-ef65-8031-2f69-144d9bfb5fad&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4jRQ3CLNfqtDB9-RnXQYHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112",
    "destinations": [
     {
      "name": "Finale Ligure",
@@ -919,116 +1536,6 @@
      "type": "trail",
      "transfer": "~1h15 (GOA)",
      "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-08",
-   "return": "2027-01-14",
-   "price": 112.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.026,
-   "link": "https://www.aviasales.com/search/TLV0801MXP14011?t=W417994345001799446800000265TLVMXP17999028001799920500000235MXPTLV_ca32e91b80b455ee6da89c9bb340f11d_9297&search_date=02122026&expected_price_uuid=01a23591-7876-8030-a390-254411deb222&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-20",
-   "return": "2027-01-26",
-   "price": 112.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.026,
-   "link": "https://www.aviasales.com/search/TLV2001MXP26011?t=W418004713001800483600000265TLVMXP18009396001800957300000235MXPTLV_51cc21b8e38ac66b492660242f04d4ba_9292&search_date=03122026&expected_price_uuid=01a23d26-b48f-8031-6e59-ea71b9045346&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-01",
-   "return": "2027-02-10",
-   "price": 112.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.026,
-   "link": "https://www.aviasales.com/search/TLV0102MXP10021?t=W418015081001801520400000265TLVMXP18022356001802253300000235MXPTLV_de11ba8316e7c68c31833333b93cb4e2_9299&search_date=03122026&expected_price_uuid=01a23e47-167a-8030-e594-3d1d7710c0ca&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MaaL4US8r250SmXh4UG5Qg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-07",
-   "return": "2027-02-17",
-   "price": 112.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.026,
-   "link": "https://www.aviasales.com/search/TLV0702MXP17021?t=W418020265001802038800000265TLVMXP18028404001802858100000235MXPTLV_89b1b1beac36dbc0100f8a18b8058b77_9299&search_date=03122026&expected_price_uuid=01a23e48-5199-8031-27ae-d5cf55fa98de&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3nHNDOMq7hABuBeOmKA2tA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-03-17",
-   "return": "2027-03-25",
-   "price": 355.0,
-   "airline": "BZ",
-   "flight": "252",
-   "baseline": 364,
-   "basis": "history",
-   "discount": 0.026,
-   "link": "https://www.aviasales.com/search/TLV1703BCN25031?t=BZ18052779001805291100000280TLVBCN18059832001806001800000250BCNTLV_ff785f4ec275defd9f18ca6ec7210c77_29333&search_date=01122026&expected_price_uuid=01a230e1-a6d8-8031-62c4-25c348795996&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VjfkMUjRVck64Vubk1Xfog&expected_price_source=share&expected_price_currency=usd&expected_price=355",
-   "destinations": [
-    {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
     }
    ]
   },
@@ -1057,15 +1564,15 @@
   {
    "airport": "BCN",
    "airport_name": "Barcelona",
-   "depart": "2026-12-14",
-   "return": "2026-12-17",
-   "price": 283.0,
+   "depart": "2027-03-17",
+   "return": "2027-03-25",
+   "price": 355.0,
    "airline": "BZ",
    "flight": "252",
-   "baseline": 289,
+   "baseline": 362,
    "basis": "history",
-   "discount": 0.021,
-   "link": "https://www.aviasales.com/search/TLV1412BCN17121?t=BZ17972427001797255900000280TLVBCN17975187001797537600000255BCNTLV_8157f96308f426f2434119e01c49a31c_23458&search_date=02122026&expected_price_uuid=01a237d8-a1b0-8030-e96f-17b2e069d4a6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9I6u2P09uf_F_j0VVqipuA&expected_price_source=share&expected_price_currency=usd&expected_price=283",
+   "discount": 0.019,
+   "link": "https://www.aviasales.com/search/TLV1703BCN25031?t=BZ18052779001805291100000280TLVBCN18059832001806001800000250BCNTLV_ff785f4ec275defd9f18ca6ec7210c77_29333&search_date=01122026&expected_price_uuid=01a230e1-a6d8-8031-62c4-25c348795996&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VjfkMUjRVck64Vubk1Xfog&expected_price_source=share&expected_price_currency=usd&expected_price=355",
    "destinations": [
     {
      "name": "Girona",
@@ -1073,116 +1580,6 @@
      "type": "trail",
      "transfer": "~1h (GRO), ~1h30 (BCN)",
      "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-04-01",
-   "return": "2027-04-04",
-   "price": 377.0,
-   "airline": "IZ",
-   "flight": "271",
-   "baseline": 384,
-   "basis": "history",
-   "discount": 0.018,
-   "link": "https://www.aviasales.com/search/TLV0104BCN04041?t=IZ18065973001806610800000285TLVBCN18068781001806896400000245BCNTLV_f0cc5283c123b40c02aaaaf6fe018424_31012&search_date=27112026&expected_price_uuid=01a21c68-dafd-8030-684b-03e2d622ad06&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_L7eJEJd6ZYjek0oE4e7SA&expected_price_source=share&expected_price_currency=usd&expected_price=377",
-   "destinations": [
-    {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-23",
-   "return": "2027-01-27",
-   "price": 113.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.017,
-   "link": "https://www.aviasales.com/search/TLV2301MXP27011?t=W418007305001800742800000265TLVMXP18010260001801043700000235MXPTLV_dc537eca24500ceb4e195eb16058c755_9397&search_date=02122026&expected_price_uuid=01a238bd-57cc-8030-e0e6-fdaf281cd10f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPx_vxOleWvmY0AJ8RN0rg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=113",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-01",
-   "return": "2027-02-11",
-   "price": 113.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.017,
-   "link": "https://www.aviasales.com/search/TLV0102MXP11021?t=W418015081001801520400000265TLVMXP18023511001802368800000235MXPTLV_adf27ad6e17c2c20e173495e45b07914_9341&search_date=03122026&expected_price_uuid=01a23e47-1252-8031-6a2f-edf69e7ba8e5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CMxjg8NMay8XGEDH1yQhGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=113",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-02",
-   "return": "2027-02-11",
-   "price": 113.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.017,
-   "link": "https://www.aviasales.com/search/TLV0202MXP11021?t=W418015945001801606800000265TLVMXP18023220001802339700000235MXPTLV_7a2146219d97cbd0b8486e7411753c2c_9341&search_date=03122026&expected_price_uuid=01a23e48-6f3e-8030-6a5d-c976fa843be2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MaaL4US8r250SmXh4UG5Qg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=113",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-22",
-   "return": "2027-03-01",
-   "price": 113.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.017,
-   "link": "https://www.aviasales.com/search/TLV2202MXP01031?t=W418033225001803334800000265TLVMXP18038772001803894900000235MXPTLV_bbb65ac994d549056dbfc13670615c30_9381&search_date=01122026&expected_price_uuid=01a23399-190e-8030-a666-86558acad65d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=113",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
@@ -1211,28 +1608,6 @@
   {
    "airport": "BCN",
    "airport_name": "Barcelona",
-   "depart": "2027-06-21",
-   "return": "2027-06-27",
-   "price": 455.0,
-   "airline": "LY",
-   "flight": "7710",
-   "baseline": 462,
-   "basis": "history",
-   "discount": 0.015,
-   "link": "https://www.aviasales.com/search/TLV2106BCN27061?t=LY18136005001813613700000280TLVBCN18140568001814075700000255BCNTLV_c35fc026be9a3dc8b042e014316e871b_37657&search_date=03122026&expected_price_uuid=01a23dcd-46f4-8031-291b-75560a447d27&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Nv4lGBxQCWsZrZEHXNj6pw&expected_price_source=share&expected_price_currency=usd&expected_price=455",
-   "destinations": [
-    {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
    "depart": "2027-06-22",
    "return": "2027-06-29",
    "price": 456.0,
@@ -1253,160 +1628,6 @@
    ]
   },
   {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-01",
-   "return": "2027-01-08",
-   "price": 114.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.009,
-   "link": "https://www.aviasales.com/search/TLV0101MXP08011?t=W417988297001798842000000265TLVMXP17993844001799402100000235MXPTLV_d623f57a09b92e6ab6c53ef9b5a4fbb1_9461&search_date=03122026&expected_price_uuid=01a23d22-17e7-8030-ea77-94eb481e9b13&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-25",
-   "return": "2027-02-01",
-   "price": 114.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.009,
-   "link": "https://www.aviasales.com/search/TLV2501MXP01021?t=W418009033001800915600000265TLVMXP18014580001801475700000235MXPTLV_e60d0a712d6b9814de0b443c8548f341_9461&search_date=03122026&expected_price_uuid=01a23d27-a0f3-8031-6c45-0a42cfeb1605&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-10",
-   "return": "2027-02-17",
-   "price": 114.0,
-   "airline": "W4",
-   "flight": "6406",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.009,
-   "link": "https://www.aviasales.com/search/TLV1002MXP17021?t=W418022566001802268900000265TLVMXP18028404001802858100000235MXPTLV_c1eacc0058bd1658d8bb2f36aaf23377_9459&search_date=03122026&expected_price_uuid=01a23d2d-2a98-8031-27fd-b4b9205a8cca&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sGm-RflInznjwPKMfLxw4A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-18",
-   "return": "2027-02-24",
-   "price": 114.0,
-   "airline": "W4",
-   "flight": "6406",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.009,
-   "link": "https://www.aviasales.com/search/TLV1802MXP24021?t=W418029478001802960100000265TLVMXP18034452001803462900000235MXPTLV_69b36b7fe88d467fc4fa120ac94b95e9_9459&search_date=03122026&expected_price_uuid=01a23d2f-f2ee-8030-aba1-b31835c0b190&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GN0-Vp9E36tLOm1IKmh9-A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-03",
-   "return": "2027-02-10",
-   "price": 114.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.009,
-   "link": "https://www.aviasales.com/search/TLV0302MXP10021?t=W418016809001801693200000265TLVMXP18022356001802253300000235MXPTLV_b33ee13a4e17d9aa7ea17eed7be808d2_9461&search_date=03122026&expected_price_uuid=01a23d2a-6689-8031-2442-503726589e06&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GsCiaBixpyeWnZpzCorWHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-02-26",
-   "return": "2027-03-04",
-   "price": 114.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": 0.009,
-   "link": "https://www.aviasales.com/search/TLV2602MXP04031?t=W418036681001803680400000265TLVMXP18041364001804154100000235MXPTLV_11c13bc2bbe1da2c7f8b8183b9aa57c5_9455&search_date=03122026&expected_price_uuid=01a23e37-3337-8030-a66e-5ec6ac8c7ef2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=114",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "SOF",
-   "airport_name": "Sofia",
-   "depart": "2027-08-02",
-   "return": "2027-08-08",
-   "price": 321.0,
-   "airline": "W6",
-   "flight": "4402",
-   "baseline": 324,
-   "basis": "history",
-   "discount": 0.009,
-   "link": "https://www.aviasales.com/search/TLV0208SOF08081?t=W618171978001817208000000170TLVSOF18177039001817712900000150SOFTLV_ab0e98c6a94aa9e60c554fccdcd7a6db_26376&search_date=27112026&expected_price_uuid=01a21ec2-28b7-8031-2fda-d80e031a4309&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eHmWryHJvKncZfyTznLiJQ&expected_price_source=share&expected_price_currency=usd&expected_price=321",
-   "destinations": [
-    {
-     "name": "Bansko",
-     "country": "Bulgaria",
-     "type": "lift",
-     "transfer": "~2h-2h15",
-     "notes": "Often cheap flights"
-    }
-   ]
-  },
-  {
    "airport": "BCN",
    "airport_name": "Barcelona",
    "depart": "2026-12-13",
@@ -1414,9 +1635,9 @@
    "price": 287.0,
    "airline": "BZ",
    "flight": "252",
-   "baseline": 289,
+   "baseline": 286,
    "basis": "history",
-   "discount": 0.007,
+   "discount": -0.002,
    "link": "https://www.aviasales.com/search/TLV1312BCN17121?t=BZ17971563001797169500000280TLVBCN17975187001797537600000255BCNTLV_0c397ff459b4f8768159f70f3b05d8fc_23838&search_date=02122026&expected_price_uuid=01a23680-a8e2-8030-24c8-1bd7d5677899&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ujRAdWQ-axTDY5jPGomaFg&expected_price_source=share&expected_price_currency=usd&expected_price=287",
    "destinations": [
     {
@@ -1425,72 +1646,6 @@
      "type": "trail",
      "transfer": "~1h (GRO), ~1h30 (BCN)",
      "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-01-13",
-   "return": "2027-01-17",
-   "price": 342.0,
-   "airline": "BZ",
-   "flight": "252",
-   "baseline": 344,
-   "basis": "history",
-   "discount": 0.006,
-   "link": "https://www.aviasales.com/search/TLV1301BCN17011?t=BZ17998347001799847900000280TLVBCN18001848001800202200000230BCNTLV_d39086bd5db42c73d0d70e58c5185559_28071&search_date=27112026&expected_price_uuid=01a21f08-84be-8031-6fe1-2c84012b7c1b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6GNDv-CCVVkhtDYGPJ13yg&expected_price_source=share&expected_price_currency=usd&expected_price=342",
-   "destinations": [
-    {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "FRA",
-   "airport_name": "Frankfurt",
-   "depart": "2027-05-20",
-   "return": "2027-05-24",
-   "price": 347.0,
-   "airline": "DE",
-   "flight": "4309",
-   "baseline": 348,
-   "basis": "history",
-   "discount": 0.004,
-   "link": "https://www.aviasales.com/search/TLV2005FRA24051?t=DE18107934001810806000000270TLVFRA18111693001811189400000275FRATLV_7249675e028e6a05d815d8f35937883d_28490&search_date=27112026&expected_price_uuid=01a21d38-a58c-8030-a049-1ad40eebdc53&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0U171YSsQbmwBZio_l2W1Q&expected_price_source=share&expected_price_currency=usd&expected_price=347",
-   "destinations": [
-    {
-     "name": "Winterberg",
-     "country": "Germany",
-     "type": "lift",
-     "transfer": "~2h (DTM/DUS)",
-     "notes": ""
-    }
-   ]
-  },
-  {
-   "airport": "NCE",
-   "airport_name": "Nice",
-   "depart": "2026-12-30",
-   "return": "2027-01-06",
-   "price": 301.0,
-   "airline": "TO",
-   "flight": "3481",
-   "baseline": 302,
-   "basis": "history",
-   "discount": 0.003,
-   "link": "https://www.aviasales.com/search/TLV3012NCE06011?t=TO17986380001798648800000240TLVNCE17992206001799238600000240NCETLV_52654e16abbb4dab44a1ec3831b66ae0_24718&search_date=27112026&expected_price_uuid=01a21d26-f9ca-8031-6be7-cc1b1ba0598b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Hl4vGfunVt7611vCco9wrw&expected_price_source=share&expected_price_currency=usd&expected_price=301",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
@@ -1535,72 +1690,6 @@
      "type": "lift",
      "transfer": "~2h (DTM/DUS)",
      "notes": ""
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-17",
-   "return": "2027-01-25",
-   "price": 116.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": -0.009,
-   "link": "https://www.aviasales.com/search/TLV1701MXP25011?t=W418002121001800224400000265TLVMXP18008532001800870900000235MXPTLV_2e10a77966635f54892290e4aa1dc6ad_9499&search_date=28112026&expected_price_uuid=01a2238d-2291-8031-26f3-7bbdcc5808db&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=K4FRghUbZIZGZxp4Grz49w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=116",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-13",
-   "return": "2027-01-19",
-   "price": 116.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": -0.009,
-   "link": "https://www.aviasales.com/search/TLV1301MXP19011?t=W417998665001799878800000265TLVMXP18003348001800352500000235MXPTLV_b6c61453ab3e95e27aba373afd0f1823_9669&search_date=03122026&expected_price_uuid=01a23ab4-9271-8030-2e0e-11e54230e190&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rDPvoRi6fbPEt0-KVkjzGw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=116",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
-   "airport": "MXP",
-   "airport_name": "Milan Malpensa",
-   "depart": "2027-01-12",
-   "return": "2027-01-17",
-   "price": 116.0,
-   "airline": "W4",
-   "flight": "6404",
-   "baseline": 115,
-   "basis": "history",
-   "discount": -0.009,
-   "link": "https://www.aviasales.com/search/TLV1201MXP17011?t=W417997801001799792400000265TLVMXP18001620001800179700000235MXPTLV_eabe01cea041c92a2ef8da271be00623_9500&search_date=29112026&expected_price_uuid=01a22627-20b0-8030-2ce6-fc1d884251f7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4jRQ3CLNfqtDB9-RnXQYHg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=116",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
     }
    ]
   },
@@ -1656,9 +1745,9 @@
    "price": 353.0,
    "airline": "DE",
    "flight": "4309",
-   "baseline": 348,
+   "baseline": 347,
    "basis": "history",
-   "discount": -0.013,
+   "discount": -0.017,
    "link": "https://www.aviasales.com/search/TLV0705FRA11051?t=DE18096702001809682800000270TLVFRA18100461001810066200000275FRATLV_a742c3bf0d706d1793f61311057d1dc2_29323&search_date=02122026&expected_price_uuid=01a237ed-5034-8030-ab37-4cbc40f27726&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0U171YSsQbmwBZio_l2W1Q&expected_price_source=share&expected_price_currency=usd&expected_price=353",
    "destinations": [
     {
@@ -1671,134 +1760,68 @@
    ]
   },
   {
-   "airport": "ZRH",
-   "airport_name": "Zurich",
-   "depart": "2027-06-03",
-   "return": "2027-06-06",
-   "price": 352.0,
-   "airline": "LX",
-   "flight": "253",
-   "baseline": 346,
-   "basis": "history",
-   "discount": -0.017,
-   "link": "https://www.aviasales.com/search/TLV0306ZRH06061?t=LX18120465001812058500000260TLVZRH18123216001812339300000235ZRHTLV_83ee95b07031a43d0bf092cdd259eeb7_28945&search_date=27112026&expected_price_uuid=01a21d30-7d7a-8030-e50c-3d2c888c02ae&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kkzK2rHEG4X-yiZZRgr0JA&expected_price_source=share&expected_price_currency=usd&expected_price=352",
-   "destinations": [
-    {
-     "name": "Lenzerheide",
-     "country": "Switzerland",
-     "type": "lift",
-     "transfer": "~2h",
-     "notes": "World Cup venue"
-    }
-   ]
-  },
-  {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-06-24",
-   "return": "2027-06-30",
-   "price": 471.0,
+   "airport": "MUC",
+   "airport_name": "Munich",
+   "depart": "2027-09-14",
+   "return": "2027-09-21",
+   "price": 417.0,
    "airline": "LY",
-   "flight": "391",
-   "baseline": 462,
+   "flight": "353",
+   "baseline": 405,
    "basis": "history",
-   "discount": -0.019,
-   "link": "https://www.aviasales.com/search/TLV2406BCN30061?t=LY18138597001813872900000280TLVBCN18143955001814414400000255BCNTLV_a13db0530c888ccb9e6140fbe9da71f8_38943&search_date=03122026&expected_price_uuid=01a23e10-ba44-8030-62a3-2330679245cc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D9mMsxvpwy1-IxRQSv4ymw&expected_price_source=share&expected_price_currency=usd&expected_price=471",
+   "discount": -0.03,
+   "link": "https://www.aviasales.com/search/TLV1409MUC21091?t=LY18209016001820913000000250TLVMUC18215223001821539400000225MUCTLV_74487e912e01831af31136e829ea958d_34620&search_date=04122026&expected_price_uuid=01a24213-6088-8031-6644-47f8de8e1c0f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SeCLEu1VLbDabdzH1fT6aQ&expected_price_source=share&expected_price_currency=usd&expected_price=417",
    "destinations": [
     {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-01-12",
-   "return": "2027-01-19",
-   "price": 352.0,
-   "airline": "BZ",
-   "flight": "252",
-   "baseline": 344,
-   "basis": "history",
-   "discount": -0.023,
-   "link": "https://www.aviasales.com/search/TLV1201BCN19011?t=BZ17997483001799761500000280TLVBCN18003699001800388800000255BCNTLV_534549419b4e194a5e80e2d00d37c8d2_28968&search_date=30112026&expected_price_uuid=01a22e1d-a572-8030-e75b-28d8aa8545b4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M-liPhFLLePXlXahcPkNtg&expected_price_source=share&expected_price_currency=usd&expected_price=352",
-   "destinations": [
-    {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "BCN",
-   "airport_name": "Barcelona",
-   "depart": "2027-01-19",
-   "return": "2027-01-26",
-   "price": 352.0,
-   "airline": "BZ",
-   "flight": "252",
-   "baseline": 344,
-   "basis": "history",
-   "discount": -0.023,
-   "link": "https://www.aviasales.com/search/TLV1901BCN26011?t=BZ18003531001800366300000280TLVBCN18009747001800993600000255BCNTLV_ba6460020c240308f8d6c1cd081ec773_29217&search_date=03122026&expected_price_uuid=01a23b29-b7d7-8031-218f-e4e9ec3929db&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M-liPhFLLePXlXahcPkNtg&expected_price_source=share&expected_price_currency=usd&expected_price=352",
-   "destinations": [
-    {
-     "name": "Girona",
-     "country": "Spain",
-     "type": "trail",
-     "transfer": "~1h (GRO), ~1h30 (BCN)",
-     "notes": "Mild winters, shuttle and trail riding"
-    }
-   ]
-  },
-  {
-   "airport": "ZRH",
-   "airport_name": "Zurich",
-   "depart": "2027-06-02",
-   "return": "2027-06-05",
-   "price": 354.0,
-   "airline": "LX",
-   "flight": "253",
-   "baseline": 346,
-   "basis": "history",
-   "discount": -0.023,
-   "link": "https://www.aviasales.com/search/TLV0206ZRH05061?t=LX18119601001811972100000260TLVZRH18122352001812252900000235ZRHTLV_1a23711c19ae853609083836966a262f_29101&search_date=27112026&expected_price_uuid=01a21d30-7943-8031-6e99-a1ff6fc7fb59&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kkzK2rHEG4X-yiZZRgr0JA&expected_price_source=share&expected_price_currency=usd&expected_price=354",
-   "destinations": [
-    {
-     "name": "Lenzerheide",
-     "country": "Switzerland",
+     "name": "Leogang - Saalbach-Hinterglemm",
+     "country": "Austria",
      "type": "lift",
-     "transfer": "~2h",
-     "notes": "World Cup venue"
+     "transfer": "~1h (SZG), ~2h (MUC)",
+     "notes": "Top-tier park, Leogang and Saalbach on one area"
     }
    ]
   },
   {
-   "airport": "VIE",
-   "airport_name": "Vienna",
-   "depart": "2027-10-01",
-   "return": "2027-10-08",
-   "price": 483.0,
-   "airline": "OS",
-   "flight": "0080",
-   "baseline": 472,
+   "airport": "MUC",
+   "airport_name": "Munich",
+   "depart": "2027-09-15",
+   "return": "2027-09-22",
+   "price": 417.0,
+   "airline": "LY",
+   "flight": "353",
+   "baseline": 405,
    "basis": "history",
-   "discount": -0.023,
-   "link": "https://www.aviasales.com/search/TLV0110VIE08101?t=OS18224046001822414500000225TLVVIE18230268001823042700000205VIETLV_e9870c4c917213ce054e561a5f99c55b_39702&search_date=27112026&expected_price_uuid=01a21ed7-6ad6-8031-21ba-5be570db4df4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UVJAV72qZeeAk6V9eoh3Qw&expected_price_source=share&expected_price_currency=usd&expected_price=483",
+   "discount": -0.03,
+   "link": "https://www.aviasales.com/search/TLV1509MUC22091?t=LY18209880001820999400000250TLVMUC18216432001821660300000225MUCTLV_6db2c466a89d745846b6afcf1f06f9bc_34620&search_date=04122026&expected_price_uuid=01a24216-9ddc-8030-e431-15618d5deff1&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uVWmkL1taWX23OLuloG-0A&expected_price_source=share&expected_price_currency=usd&expected_price=417",
    "destinations": [
     {
-     "name": "Kalnica Bike Park",
-     "country": "Slovakia",
+     "name": "Leogang - Saalbach-Hinterglemm",
+     "country": "Austria",
      "type": "lift",
-     "transfer": "verify (~1h45-2h)",
-     "notes": "Your list, check transfer from airport"
+     "transfer": "~1h (SZG), ~2h (MUC)",
+     "notes": "Top-tier park, Leogang and Saalbach on one area"
+    }
+   ]
+  },
+  {
+   "airport": "MUC",
+   "airport_name": "Munich",
+   "depart": "2027-09-16",
+   "return": "2027-09-23",
+   "price": 417.0,
+   "airline": "LY",
+   "flight": "351",
+   "baseline": 405,
+   "basis": "history",
+   "discount": -0.03,
+   "link": "https://www.aviasales.com/search/TLV1609MUC23091?t=LY18211089001821120300000250TLVMUC18216951001821712200000225MUCTLV_8495344df2db29e1c94c9f0ae34146fe_34620&search_date=04122026&expected_price_uuid=01a24216-f8cc-8030-e176-0db978f65a89&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TD0OwWGtMl1pQ6DZ1gNX4Q&expected_price_source=share&expected_price_currency=usd&expected_price=417",
+   "destinations": [
+    {
+     "name": "Leogang - Saalbach-Hinterglemm",
+     "country": "Austria",
+     "type": "lift",
+     "transfer": "~1h (SZG), ~2h (MUC)",
+     "notes": "Top-tier park, Leogang and Saalbach on one area"
     }
    ]
   },
@@ -1893,28 +1916,6 @@
   {
    "airport": "MUC",
    "airport_name": "Munich",
-   "depart": "2027-07-27",
-   "return": "2027-08-10",
-   "price": 579.0,
-   "airline": "LY",
-   "flight": "353",
-   "baseline": 547,
-   "basis": "history",
-   "discount": -0.059,
-   "link": "https://www.aviasales.com/search/TLV2707MUC10081?t=LY18166680001816679100000245TLVMUC18178932001817910300000225MUCTLV_d4cb9ec91398c2354f4a633c9273bc4d_47512&search_date=28112026&expected_price_uuid=01a220be-ca72-8040-6773-f5aa3641fd47&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6jA0FVkA4Ria1-XhhXlFbA&expected_price_source=share&expected_price_currency=usd&expected_price=579",
-   "destinations": [
-    {
-     "name": "Leogang - Saalbach-Hinterglemm",
-     "country": "Austria",
-     "type": "lift",
-     "transfer": "~1h (SZG), ~2h (MUC)",
-     "notes": "Top-tier park, Leogang and Saalbach on one area"
-    }
-   ]
-  },
-  {
-   "airport": "MUC",
-   "airport_name": "Munich",
    "depart": "2027-07-26",
    "return": "2027-07-31",
    "price": 589.0,
@@ -2001,17 +2002,39 @@
    ]
   },
   {
+   "airport": "MUC",
+   "airport_name": "Munich",
+   "depart": "2027-06-04",
+   "return": "2027-06-07",
+   "price": 525.0,
+   "airline": "LH",
+   "flight": "681",
+   "baseline": 479,
+   "basis": "history",
+   "discount": -0.096,
+   "link": "https://www.aviasales.com/search/TLV0406MUC07061?t=LH18121287001812140100000250TLVMUC18123975001812414900000230MUCTLV_59a677ea62e50898b8aef8cfb2755de3_43440&search_date=04122026&expected_price_uuid=01a2404d-80af-8030-67ee-6e2c7982416a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TE8k9cY9J007MqU_xaNaYA&expected_price_source=share&expected_price_currency=usd&expected_price=525",
+   "destinations": [
+    {
+     "name": "Leogang - Saalbach-Hinterglemm",
+     "country": "Austria",
+     "type": "lift",
+     "transfer": "~1h (SZG), ~2h (MUC)",
+     "notes": "Top-tier park, Leogang and Saalbach on one area"
+    }
+   ]
+  },
+  {
    "airport": "ZRH",
    "airport_name": "Zurich",
    "depart": "2027-08-22",
    "return": "2027-08-27",
-   "price": 596.0,
+   "price": 593.0,
    "airline": "LX",
    "flight": "253",
    "baseline": 539,
    "basis": "history",
-   "discount": -0.106,
-   "link": "https://www.aviasales.com/search/TLV2208ZRH27081?t=LX18189585001818970500000260TLVZRH18194064001819424100000235ZRHTLV_b5714c27de50399ab6422001cfbe9e44_49386&search_date=03122026&expected_price_uuid=01a23d15-8a00-8030-6062-cf830884b094&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=59zA2jg-_mIg-P-SsW4SEg&expected_price_source=share&expected_price_currency=usd&expected_price=596",
+   "discount": -0.1,
+   "link": "https://www.aviasales.com/search/TLV2208ZRH27081?t=LX18189585001818970500000260TLVZRH18194064001819424100000235ZRHTLV_b5714c27de50399ab6422001cfbe9e44_49427&search_date=05122026&expected_price_uuid=01a24599-9c16-8031-611b-92906763800b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=59zA2jg-_mIg-P-SsW4SEg&expected_price_source=share&expected_price_currency=usd&expected_price=593",
    "destinations": [
     {
      "name": "Lenzerheide",
@@ -2030,9 +2053,9 @@
    "price": 474.0,
    "airline": "LY",
    "flight": "6173",
-   "baseline": 427,
+   "baseline": 428,
    "basis": "history",
-   "discount": -0.11,
+   "discount": -0.107,
    "link": "https://www.aviasales.com/search/TLV0905NCE23051?t=LY18098814001809893100000255TLVNCE18111075001811124900000230NCETLV_43666d170d321c66b78a35f3f84167b7_39404&search_date=03122026&expected_price_uuid=01a23a78-71ee-8031-2e15-779d1509c0e3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=XzlNnIPpPkL66_pfZYc-Jw&expected_price_source=share&expected_price_currency=usd&expected_price=474",
    "destinations": [
     {
@@ -2100,28 +2123,6 @@
    "basis": "history",
    "discount": -0.14,
    "link": "https://www.aviasales.com/search/TLV2607VIE29071?t=OS18166272001816637100000225TLVVIE18168567001816872300000200VIETLV_6dfcf4ad78279a24b1513d05e92d0d97_42801&search_date=03122026&expected_price_uuid=01a23aff-e4a5-8031-6188-48f6de0da5c7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9HX9hInGG7d2JVw64WreHA&expected_price_source=share&expected_price_currency=usd&expected_price=514",
-   "destinations": [
-    {
-     "name": "Kalnica Bike Park",
-     "country": "Slovakia",
-     "type": "lift",
-     "transfer": "verify (~1h45-2h)",
-     "notes": "Your list, check transfer from airport"
-    }
-   ]
-  },
-  {
-   "airport": "VIE",
-   "airport_name": "Vienna",
-   "depart": "2027-05-10",
-   "return": "2027-05-17",
-   "price": 355.0,
-   "airline": "OS",
-   "flight": "82",
-   "baseline": 311,
-   "basis": "history",
-   "discount": -0.141,
-   "link": "https://www.aviasales.com/search/TLV1005VIE17051?t=OS18099744001809984300000225TLVVIE18105600001810575900000205VIETLV_d98f996ade0c5ef52c63fd39f93d6720_29116&search_date=28112026&expected_price_uuid=01a2219f-d370-8031-2969-384903d41060&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=AIxxzLQQc2lQ9ZGn6evZOg&expected_price_source=share&expected_price_currency=usd&expected_price=355",
    "destinations": [
     {
      "name": "Kalnica Bike Park",
@@ -2289,36 +2290,14 @@
   {
    "airport": "ZRH",
    "airport_name": "Zurich",
-   "depart": "2027-07-15",
-   "return": "2027-07-23",
-   "price": 584.0,
-   "airline": "LY",
-   "flight": "343",
-   "baseline": 475,
-   "basis": "history",
-   "discount": -0.229,
-   "link": "https://www.aviasales.com/search/TLV1507ZRH23071?t=LY18156696001815681600000260TLVZRH18163422001816359900000235ZRHTLV_bacd97a9f70dabd0efbb45e9f1270b4a_47977&search_date=27112026&expected_price_uuid=01a21d49-1f1c-8030-a63c-0b9e9d8a3e7a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HD93vFXFUf0E2iz-LeyLzw&expected_price_source=share&expected_price_currency=usd&expected_price=584",
-   "destinations": [
-    {
-     "name": "Lenzerheide",
-     "country": "Switzerland",
-     "type": "lift",
-     "transfer": "~2h",
-     "notes": "World Cup venue"
-    }
-   ]
-  },
-  {
-   "airport": "ZRH",
-   "airport_name": "Zurich",
    "depart": "2027-07-21",
    "return": "2027-07-29",
    "price": 586.0,
    "airline": "LY",
    "flight": "343",
-   "baseline": 475,
+   "baseline": 476,
    "basis": "history",
-   "discount": -0.234,
+   "discount": -0.231,
    "link": "https://www.aviasales.com/search/TLV2107ZRH29071?t=LY18161880001816200000000260TLVZRH18168642001816881900000235ZRHTLV_1628592e6eeb00525538ba0ad326d0f8_47899&search_date=28112026&expected_price_uuid=01a22413-d84b-8031-658b-6152e5abe727&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O9GSPXbSYO9SF4dcotWBug&expected_price_source=share&expected_price_currency=usd&expected_price=586",
    "destinations": [
     {
@@ -2441,50 +2420,6 @@
    ]
   },
   {
-   "airport": "KRK",
-   "airport_name": "Krakow",
-   "depart": "2027-10-07",
-   "return": "2027-10-21",
-   "price": 248.0,
-   "airline": "LO",
-   "flight": "2112",
-   "baseline": 190,
-   "basis": "history",
-   "discount": -0.305,
-   "link": "https://www.aviasales.com/search/TLV0710KRK21101?t=LO18228876001822897800000230TLVKRK18240972001824113400000210KRKTLV_67a703e22afea17162b9d5d0939584de_20382&search_date=27112026&expected_price_uuid=01a21edb-ef5d-8031-6c27-8b543a88bee1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Chsb2_-AthdtQ24p_BaNmA&expected_price_source=share&expected_price_currency=usd&expected_price=248",
-   "destinations": [
-    {
-     "name": "Szczyrk",
-     "country": "Poland",
-     "type": "lift",
-     "transfer": "~1h-1h15 (KTW)",
-     "notes": "Your list"
-    }
-   ]
-  },
-  {
-   "airport": "NCE",
-   "airport_name": "Nice",
-   "depart": "2027-04-18",
-   "return": "2027-05-02",
-   "price": 592.0,
-   "airline": "LY",
-   "flight": "6173",
-   "baseline": 451,
-   "basis": "history",
-   "discount": -0.313,
-   "link": "https://www.aviasales.com/search/TLV1804NCE02051?t=LY18080676001808079300000255TLVNCE18092931001809309900000220NCETLV_5d07bd0a4150467834a9861577efa1dc_48631&search_date=27112026&expected_price_uuid=01a21e55-8895-8030-e1d4-f588758b8c16&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0bx3cTn_urmTgFiuXVp9nw&expected_price_source=share&expected_price_currency=usd&expected_price=592",
-   "destinations": [
-    {
-     "name": "Finale Ligure",
-     "country": "Italy",
-     "type": "trail",
-     "transfer": "~1h15 (GOA)",
-     "notes": "The enduro classic, shuttles run most of the year"
-    }
-   ]
-  },
-  {
    "airport": "NCE",
    "airport_name": "Nice",
    "depart": "2027-04-19",
@@ -2558,9 +2493,9 @@
    "price": 592.0,
    "airline": "LY",
    "flight": "223",
-   "baseline": 427,
+   "baseline": 428,
    "basis": "history",
-   "discount": -0.386,
+   "discount": -0.383,
    "link": "https://www.aviasales.com/search/TLV2405NCE31051?t=LY18111393001811151000000255TLVNCE18117606001811778000000230NCETLV_748474e63539999d78ce36a33549174b_49032&search_date=02122026&expected_price_uuid=01a23553-2207-8030-e572-b25163e4bd28&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wOOZDrbdaK-hH7FRPqmFMQ&expected_price_source=share&expected_price_currency=usd&expected_price=592",
    "destinations": [
     {
@@ -2569,6 +2504,72 @@
      "type": "trail",
      "transfer": "~1h15 (GOA)",
      "notes": "The enduro classic, shuttles run most of the year"
+    }
+   ]
+  },
+  {
+   "airport": "VIE",
+   "airport_name": "Vienna",
+   "depart": "2027-06-22",
+   "return": "2027-06-27",
+   "price": 474.0,
+   "airline": "OS",
+   "flight": "80",
+   "baseline": 340,
+   "basis": "history",
+   "discount": -0.394,
+   "link": "https://www.aviasales.com/search/TLV2206VIE27061?t=OS18136782001813688100000225TLVVIE18141024001814118300000205VIETLV_36803740170aa26242a478f65a1c34f5_39562&search_date=04122026&expected_price_uuid=01a2422e-6189-8030-af25-43103ac1fc05&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N7tfFwtsFF90FtluA7PjIg&expected_price_source=share&expected_price_currency=usd&expected_price=474",
+   "destinations": [
+    {
+     "name": "Kalnica Bike Park",
+     "country": "Slovakia",
+     "type": "lift",
+     "transfer": "verify (~1h45-2h)",
+     "notes": "Your list, check transfer from airport"
+    }
+   ]
+  },
+  {
+   "airport": "ZRH",
+   "airport_name": "Zurich",
+   "depart": "2027-07-01",
+   "return": "2027-07-08",
+   "price": 665.0,
+   "airline": "LY",
+   "flight": "343",
+   "baseline": 476,
+   "basis": "history",
+   "discount": -0.397,
+   "link": "https://www.aviasales.com/search/TLV0107ZRH08071?t=LY18144597001814472000000265TLVZRH18150498001815067500000235ZRHTLV_ffc059e3594215a4152e43cd7f58223e_55268&search_date=04122026&expected_price_uuid=01a24070-3818-8030-e303-ae9e7805fc5b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IsHhBZWuAckbHUiD6HUELg&expected_price_source=share&expected_price_currency=usd&expected_price=665",
+   "destinations": [
+    {
+     "name": "Lenzerheide",
+     "country": "Switzerland",
+     "type": "lift",
+     "transfer": "~2h",
+     "notes": "World Cup venue"
+    }
+   ]
+  },
+  {
+   "airport": "FRA",
+   "airport_name": "Frankfurt",
+   "depart": "2027-04-15",
+   "return": "2027-04-19",
+   "price": 575.0,
+   "airline": "DE",
+   "flight": "4309",
+   "baseline": 401,
+   "basis": "history",
+   "discount": -0.434,
+   "link": "https://www.aviasales.com/search/TLV1504FRA19041?t=DE18077694001807782000000270TLVFRA18081453001808165400000275FRATLV_22c5647b8c32f8831e421dba900bc2ee_47976&search_date=04122026&expected_price_uuid=01a242fd-0a4f-8040-2fa5-697cd83195eb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0U171YSsQbmwBZio_l2W1Q&expected_price_source=share&expected_price_currency=usd&expected_price=575",
+   "destinations": [
+    {
+     "name": "Winterberg",
+     "country": "Germany",
+     "type": "lift",
+     "transfer": "~2h (DTM/DUS)",
+     "notes": ""
     }
    ]
   },
@@ -2595,28 +2596,6 @@
    ]
   },
   {
-   "airport": "VCE",
-   "airport_name": "Venice",
-   "depart": "2027-07-07",
-   "return": "2027-07-11",
-   "price": 612.0,
-   "airline": "W4",
-   "flight": "6718",
-   "baseline": 413,
-   "basis": "history",
-   "discount": -0.482,
-   "link": "https://www.aviasales.com/search/TLV0707VCE11071?t=W418149580001814968500000235TLVVCE18153435001815359100000200VCETLV_b839a093d39912556557b131522f9d19_50263&search_date=28112026&expected_price_uuid=01a221fe-8f79-8030-6ab1-f8d5049002aa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dZ0xzX5LYiusddF5lZSrJQ&expected_price_source=share&expected_price_currency=usd&expected_price=612",
-   "destinations": [
-    {
-     "name": "Kronplatz (Plan de Corones)",
-     "country": "Italy",
-     "type": "lift",
-     "transfer": "~2h15 (INN)",
-     "notes": ""
-    }
-   ]
-  },
-  {
    "airport": "FRA",
    "airport_name": "Frankfurt",
    "depart": "2027-04-26",
@@ -2639,24 +2618,24 @@
    ]
   },
   {
-   "airport": "VCE",
-   "airport_name": "Venice",
-   "depart": "2027-05-21",
-   "return": "2027-05-25",
-   "price": 363.0,
-   "airline": "W4",
-   "flight": "6718",
-   "baseline": 204,
+   "airport": "KRK",
+   "airport_name": "Krakow",
+   "depart": "2027-05-13",
+   "return": "2027-05-16",
+   "price": 451.0,
+   "airline": "W6",
+   "flight": "1996",
+   "baseline": 259,
    "basis": "history",
-   "discount": -0.779,
-   "link": "https://www.aviasales.com/search/TLV2105VCE25051?t=W418108972001810907700000235TLVVCE18112827001811298300000200VCETLV_2ca9837d30bb84b5df2bf85b87901032_30092&search_date=02122026&expected_price_uuid=01a23535-8e68-8030-2491-f91dfdad62f7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dZ0xzX5LYiusddF5lZSrJQ&expected_price_source=share&expected_price_currency=usd&expected_price=363",
+   "discount": -0.741,
+   "link": "https://www.aviasales.com/search/TLV1305KRK16051?t=W618102063001810216200000225TLVKRK18104460001810462200000210KRKTLV_777e9e547dd6e14af375ab75fbebfc3c_37601&search_date=04122026&expected_price_uuid=01a24320-1d0b-8030-6a99-7ce1209d88c8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dVgEt_PT0tdnbxtFGsXfnQ&expected_price_source=share&expected_price_currency=usd&expected_price=451",
    "destinations": [
     {
-     "name": "Kronplatz (Plan de Corones)",
-     "country": "Italy",
+     "name": "Szczyrk",
+     "country": "Poland",
      "type": "lift",
-     "transfer": "~2h15 (INN)",
-     "notes": ""
+     "transfer": "~1h-1h15 (KTW)",
+     "notes": "Your list"
     }
    ]
   },
@@ -2707,15 +2686,15 @@
   {
    "airport": "VCE",
    "airport_name": "Venice",
-   "depart": "2027-06-07",
-   "return": "2027-06-13",
-   "price": 633.0,
+   "depart": "2027-05-21",
+   "return": "2027-05-25",
+   "price": 363.0,
    "airline": "W4",
    "flight": "6718",
-   "baseline": 351,
+   "baseline": 199,
    "basis": "history",
-   "discount": -0.803,
-   "link": "https://www.aviasales.com/search/TLV0706VCE13061?t=W418123660001812376500000235TLVVCE18129243001812939900000200VCETLV_d7565e12dc503aac16514c4a5297fbb0_51994&search_date=28112026&expected_price_uuid=01a22196-c0c5-8030-6718-75c839697218&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_fR1DsaHLV4EtN7RE4Em8Q&expected_price_source=share&expected_price_currency=usd&expected_price=633",
+   "discount": -0.824,
+   "link": "https://www.aviasales.com/search/TLV2105VCE25051?t=W418108972001810907700000235TLVVCE18112827001811298300000200VCETLV_2ca9837d30bb84b5df2bf85b87901032_30092&search_date=02122026&expected_price_uuid=01a23535-8e68-8030-2491-f91dfdad62f7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dZ0xzX5LYiusddF5lZSrJQ&expected_price_source=share&expected_price_currency=usd&expected_price=363",
    "destinations": [
     {
      "name": "Kronplatz (Plan de Corones)",
@@ -2866,57 +2845,6 @@
    ]
   },
   {
-   "airport": "SZG",
-   "airport_name": "Salzburg",
-   "depart": "2027-07-27",
-   "return": "2027-08-10",
-   "price": 612.0,
-   "airline": "6H",
-   "flight": "243",
-   "baseline": null,
-   "basis": "none",
-   "discount": null,
-   "link": "https://www.aviasales.com/search/TLV2707SZG10081?t=6H18166896001816698900000215TLVSZG18179121001817928600000215SZGTLV_8c9f98d3d7828272d542925f402c5061_50306&search_date=27112026&expected_price_uuid=01a21bba-b3a7-8031-642e-d2097d04a7bc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SGucr0P27e2O61dPN7Dwag&expected_price_source=share&expected_price_currency=usd&expected_price=612",
-   "destinations": [
-    {
-     "name": "Leogang - Saalbach-Hinterglemm",
-     "country": "Austria",
-     "type": "lift",
-     "transfer": "~1h (SZG), ~2h (MUC)",
-     "notes": "Top-tier park, Leogang and Saalbach on one area"
-    },
-    {
-     "name": "Schladming (Planai)",
-     "country": "Austria",
-     "type": "lift",
-     "transfer": "~1h15-1h30",
-     "notes": ""
-    }
-   ]
-  },
-  {
-   "airport": "LJU",
-   "airport_name": "Ljubljana",
-   "depart": "2027-09-08",
-   "return": "2027-09-15",
-   "price": 615.0,
-   "airline": "6H",
-   "flight": "755",
-   "baseline": null,
-   "basis": "none",
-   "discount": null,
-   "link": "https://www.aviasales.com/search/TLV0809LJU15091?t=6H18203940001820403600000220TLVLJU18210120001821027300000195LJUTLV_8a648bb63508f08866a4160a5f9e22ea_51005&search_date=03122026&expected_price_uuid=01a23c42-76c0-8030-e731-99e308e27492&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O_ZDg8FXQz-3lYh862IONA&expected_price_source=share&expected_price_currency=usd&expected_price=615",
-   "destinations": [
-    {
-     "name": "Maribor - Pohorje",
-     "country": "Slovenia",
-     "type": "lift",
-     "transfer": "~1h (GRZ), ~1h30 (LJU)",
-     "notes": "Your list, long season"
-    }
-   ]
-  },
-  {
    "airport": "DUS",
    "airport_name": "Dusseldorf",
    "depart": "2027-07-06",
@@ -3027,6 +2955,28 @@
    ]
   },
   {
+   "airport": "VIE",
+   "airport_name": "Vienna",
+   "depart": "2027-04-19",
+   "return": "2027-04-26",
+   "price": 723.0,
+   "airline": "OS",
+   "flight": "0080",
+   "baseline": 312,
+   "basis": "history",
+   "discount": -1.317,
+   "link": "https://www.aviasales.com/search/TLV1904VIE26041?t=OS18081486001808158500000225TLVVIE18087342001808750100000205VIETLV_18c877e610164b047ed0c8aabb51f389_60269&search_date=04122026&expected_price_uuid=01a242a5-e3c8-8030-e1ad-9c6276582f90&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JpQ0v1wpc4m-XgeaEZpW_g&expected_price_source=share&expected_price_currency=usd&expected_price=723",
+   "destinations": [
+    {
+     "name": "Kalnica Bike Park",
+     "country": "Slovakia",
+     "type": "lift",
+     "transfer": "verify (~1h45-2h)",
+     "notes": "Your list, check transfer from airport"
+    }
+   ]
+  },
+  {
    "airport": "VCE",
    "airport_name": "Venice",
    "depart": "2027-05-06",
@@ -3034,9 +2984,9 @@
    "price": 500.0,
    "airline": "LY",
    "flight": "289",
-   "baseline": 204,
+   "baseline": 199,
    "basis": "history",
-   "discount": -1.451,
+   "discount": -1.513,
    "link": "https://www.aviasales.com/search/TLV0605VCE13051?t=LY18096264001809636600000230TLVVCE18102459001810261500000200VCETLV_ee2970e7d82d2ce4c576c53d8b5ee2c6_41469&search_date=03122026&expected_price_uuid=01a23c21-27d5-8030-a557-76b40d233403&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b6deBZrV111-IAxWx69lAw&expected_price_source=share&expected_price_currency=usd&expected_price=500",
    "destinations": [
     {
@@ -3056,32 +3006,10 @@
    "price": 595.0,
    "airline": "W6",
    "flight": "2606",
-   "baseline": 209,
+   "baseline": 210,
    "basis": "history",
-   "discount": -1.847,
+   "discount": -1.84,
    "link": "https://www.aviasales.com/search/TLV2104BTS28041?t=W618083472001808356500000215TLVBTS18089328001808948700000205BTSTLV_7f5889b053dbbc2db6248c563cdb3f53_48944&search_date=29112026&expected_price_uuid=01a22893-8c82-8031-2b4e-09c637a45fd9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GQ7f5nbxlgGeN5eIvf8WIw&expected_price_source=share&expected_price_currency=usd&expected_price=595",
-   "destinations": [
-    {
-     "name": "Kalnica Bike Park",
-     "country": "Slovakia",
-     "type": "lift",
-     "transfer": "verify (~1h45-2h)",
-     "notes": "Your list, check transfer from airport"
-    }
-   ]
-  },
-  {
-   "airport": "BTS",
-   "airport_name": "Bratislava",
-   "depart": "2027-05-06",
-   "return": "2027-05-11",
-   "price": 596.0,
-   "airline": "W6",
-   "flight": "2606",
-   "baseline": 152,
-   "basis": "history",
-   "discount": -2.921,
-   "link": "https://www.aviasales.com/search/TLV0605BTS11051?t=W618096432001809652500000215TLVBTS18100560001810071900000205BTSTLV_3c9fbf7c778318e04897781a95984a93_48935&search_date=27112026&expected_price_uuid=01a21e4f-5987-8030-a327-513b32645fbb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aWm7QYwkdVNCDwOOGoaxRg&expected_price_source=share&expected_price_currency=usd&expected_price=596",
    "destinations": [
     {
      "name": "Kalnica Bike Park",
